@@ -1,2 +1,2 @@
-what is that
+what is that\n
 test
