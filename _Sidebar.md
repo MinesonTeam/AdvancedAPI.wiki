@@ -1,4 +1,2 @@
-what is that
-***
-
-test
+* what is that
+* test
