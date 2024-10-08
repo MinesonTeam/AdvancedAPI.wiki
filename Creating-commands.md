@@ -1,5 +1,5 @@
 # Command registration
-`
+```
 // Create our command
 new SimpleCommand("broadcastmsg")
     .permission("broadcast")                                     // Required permissions
@@ -8,4 +8,4 @@ new SimpleCommand("broadcastmsg")
         Bukkit.getServer().broadcastMessage(message);
     })
     .register();
-`
+```
