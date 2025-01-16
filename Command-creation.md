@@ -92,7 +92,7 @@ All methods return the `ICommand` object, allowing method chaining.
 
 ## Example Usage
 ```java
-ICommand command = new BaseCommand()
+new AdvancedCommand(”test”)
     .description("Example command")
     .label("example")
     .permission("example.use")
@@ -103,11 +103,9 @@ ICommand command = new BaseCommand()
         sender.sendMessage("Command executed!");
         return true;
     })
-    .complete((sender, args) -> List.of("player1", "player2"));
+    .complete((sender, args) -> List.of("player1", "player2")).register();
 
-command.register();
-
-Benefits of Using ICommand
+### Benefits of Using
 	•	Simplifies the setup and management of commands with method chaining.
 	•	Easily supports adding subcommands and arguments.
 	•	Separates execution and tab completion logic for better organization.
