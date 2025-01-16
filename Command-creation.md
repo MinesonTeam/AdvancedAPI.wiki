@@ -83,13 +83,6 @@ All methods return the `ICommand` object, allowing method chaining.
 - **`complete(TabCompleter completer)`**  
   Adds a tab completion handler.
 
-## Additional Methods
-- **`hasPermission(CommandSender sender)`**  
-  Checks if the sender has the required permission to execute the command.
-
-- **`register()`**  
-  Registers the command using `CommandUtil.registerCommand()`.
-
 ## Example Usage
 ```java
 new AdvancedCommand(”test”)
@@ -104,6 +97,7 @@ new AdvancedCommand(”test”)
         return true;
     })
     .complete((sender, args) -> List.of("player1", "player2")).register();
+```
 
 ### Benefits of Using
 	•	Simplifies the setup and management of commands with method chaining.
